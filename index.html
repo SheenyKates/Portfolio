@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheeny Kates Dagala | Portfolio</title>
+    <link rel="icon" type="image/png" href="images/student.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <h2 class="logo">Sheeny Kates Dagala</h2>
+
+        <!-- Mobile Menu Toggle -->
+        <div class="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <h1>Hello, I'm <span>Sheeny Kates Dagala</span></h1>
+                <p>Student | Designer | Aspiring Educator</p>
+                <p>College of Information Technology and Computing</p>
+                <p>University of Science and Technology of Southern Philippines</p>
+                <p>Bachelor of Science in Information Technology</p>
+                <br>
+                <!-- Checkbox (Hidden) -->
+                <input type="checkbox" id="toggleAbout" class="toggle-checkbox">
+                <!-- About Me Button -->
+                <label for="toggleAbout" class="btn">Description</label>
+                <!-- About Me Section -->
+                <div class="about-me">
+                    <p></p>
+                    <p>
+                        I am Sheeny Kates Dagala, a Bachelor of Science in IT student passionate about design, 
+                        technology, and education. I focus on creative problem-solving to bridge design and 
+                        computing for impactful solutions, currently studying at the University of Science and 
+                        Technology of Southern Philippines.
+                    </p>
+                </div>
+                <div class="social-links">
+                    <a href="https://web.facebook.com/leejoo.young.31392?_rdc=1&_rdr#" class="social-icon"
+                        target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://github.com/SheenyKates" class="social-icon"
+                        target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/shny.k_?igsh=MXF2ZjJuZnF0aXFoYQ==" class="social-icon"
+                        target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="blob"></div> <!-- Abstract Shape -->
+                <img src="prof.jpg" alt="Profile Picture">
+            </div>
+        </section>
+
+        <!-- Expanded About Section -->
+        <section id="about" class="about-section">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Educational Journey</h3>
+                    <p>Currently pursuing a degree in Information Technology at the University of Science and Technology
+                        of Southern Philippines, I am passionate about bridging technology and creative solutions. My
+                        academic journey has been driven by a curiosity to understand how technology can transform
+                        learning and communication.</p>
+
+                    <h3>Professional Aspiration</h3>
+                    <p>My goal is to become an innovative educator and technologist who can leverage design thinking and
+                        digital tools to create impactful learning experiences. I'm particularly interested in
+                        educational technology, user experience design, and creating accessible digital solutions that
+                        empower learners.</p>
+
+                    <h3>Core Values</h3>
+                    <ul class="values-list">
+                        <li><i class="fas fa-arrow-right"></i> Continuous Learning</li>
+                        <li><i class="fas fa-arrow-right"></i> Creative Problem-Solving</li>
+                        <li><i class="fas fa-arrow-right"></i> Inclusive Design</li>
+                        <li><i class="fas fa-arrow-right"></i> Technological Innovation</li>
+                    </ul>
+                </div>
+                <div class="about-timeline">
+                    <h3>Academic Milestones</h3>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h4>Bachelor of Science in Information Technology</h4>
+                            <p>University of Science and Technology of Southern Philippines</p>
+                            <span class="timeline-date">Expected Graduation: 2027</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h4>Academic Excellence Award</h4>
+                            <p>College of Information Technology and Computing</p>
+                            <span class="timeline-date">2023</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h4>Web Development Certification</h4>
+                            <p>Online Junior Developer</p>
+                            <span class="timeline-date">2022</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <h2>My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Graphic Design</h3>
+                    <p>Creative visual communication and design solutions</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Web Development</h3>
+                    <p>Front-end and responsive web design</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h3>Educational Technology</h3>
+                    <p>Innovative learning and teaching strategies</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2>Get In Touch</h2>
+            <div class="contact-container">
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Contact Details</h3>
+                    <p><i class="fas fa-envelope"></i>sheenykatesdagala@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +639922156277</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Pagatpat,CDOC, Misamis Oriental, Philippines</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Sheeny Kates Dagala. All Rights Reserved.</p>
+    </footer>
+    <script src="floating-dots.js"></script>
+    <script>
+        // Mobile Menu Toggle
+    document.addEventListener('DOMContentLoaded', () => {
+        const menuToggle = document.querySelector('.mobile-menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+        });
+
+        // Close menu when a link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuToggle.classList.remove('active');
+            });
+        });
+    });
+    </script>
+</body>
+
+</html>
